@@ -1,0 +1,3 @@
+/home/azubi/programme/cpp/lernen/build/CMakeFiles/learn.dir
+/home/azubi/programme/cpp/lernen/build/CMakeFiles/edit_cache.dir
+/home/azubi/programme/cpp/lernen/build/CMakeFiles/rebuild_cache.dir
